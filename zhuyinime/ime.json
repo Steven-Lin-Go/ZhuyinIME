@@ -1,0 +1,11 @@
+{
+    "name": "ZhuyinIME 注音",
+    "version": "0.2",
+    "guid": "{6220F656-5E1E-4457-A4CE-2E74DB9F4992}",
+    "locale": "zh-Hant-TW",
+    "fallbackLocale": "zh-TW",
+    "icon": "icon.ico",
+    "win8_icon": "",
+    "moduleName": "text_service",
+    "serviceName": "ZhuyinTextService"
+}

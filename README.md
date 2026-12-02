@@ -19,7 +19,10 @@ python -m tools.ime_cli "rup wu0 wu0 fu4 "   # 模擬打字：今天天氣
 
 | 路徑 | 說明 |
 |---|---|
-| `zhuyinime/engine/` | 大千排列、注音組字、詞庫、整句轉換 |
+| `zhuyinime/engine/` | 大千排列、注音組字、詞庫、整句轉換、組字區狀態機（session）、標點 |
+| `zhuyinime/text_service.py` | PIME 轉接層（Windows 按鍵 → session；單按 Shift 切中英、Shift+Space 切全半形） |
+| `zhuyinime/ime.json` | PIME 登記資料 |
+| `docs/home_test.md` | 安裝 PIME 與實機測試清單 |
 | `tools/build_dict.py` | 把 McBopomofo 詞庫轉成 `dict.bin`（含「這個」ㄍㄜˋ、「一／不」變調等口語異讀） |
 | `tools/accuracy.py` | 選字準確率測試；語料一列一句，讀音自動標注 |
 | `tools/ime_cli.py` | 命令列模擬打字 |
